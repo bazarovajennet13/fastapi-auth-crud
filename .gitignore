@@ -1,0 +1,27 @@
+﻿# Python
+__pycache__/
+*.pyc
+venv/
+.env
+*.db
+*.sqlite3
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# IDE
+.vscode/
+.idea/
+# Logs
+*.log
